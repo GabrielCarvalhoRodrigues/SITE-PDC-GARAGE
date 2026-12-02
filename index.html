@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PDC Garage | Centro Automotivo</title>
+  <meta name="description" content="PDC Garage – Centro automotivo especializado em veículos importados e premium. Manutenção, diagnóstico, motor, câmbio, suspensão e muito mais.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=2026-12-02">
+  <link rel="icon" type="image/png" href="img/logo-escudo.png">
+</head>
+<body>
+
+  <!-- ===== CABEÇALHO ===== -->
+  <header class="cabecalho" id="cabecalho">
+    <div class="conteiner cabecalho__interno">
+      <a href="#inicio" class="logo" aria-label="PDC Garage - início">
+        <img class="logo__escudo" src="img/logo-escudo.png" alt="" aria-hidden="true">
+        <span class="logo__texto">
+          <small>Centro Automotivo</small>
+          <strong>PDC GARAGE</strong>
+        </span>
+      </a>
+
+      <nav class="menu" id="menu">
+        <a href="#servicos">Serviços</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#instagram">Redes Sociais</a>
+        <a href="#contato">Contato / Localização</a>
+        <a href="#" class="botao botao--dourado botao--pequeno botao--brilho js-whatsapp">Agendar</a>
+      </nav>
+
+      <button class="botao-menu" id="botaoMenu" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== DESTAQUE (BANNER PRINCIPAL) ===== -->
+  <!-- A abertura tem 2 slides: 1) fachada (original)  2) carro interativo. Setas nas laterais trocam. -->
+  <section class="destaque" id="inicio" aria-roledescription="carrossel" aria-label="Abertura">
+    <div class="destaque__fundo" aria-hidden="true"></div>
+    <div class="destaque__slides">
+
+    <!-- SLIDE 1: abertura original com a foto da fachada -->
+    <div class="destaque__slide ativo" aria-roledescription="slide" aria-label="1 de 3">
+    <!-- Foto da fachada (WebP com reserva em JPG; versão menor no celular) -->
+    <picture class="destaque__foto" aria-hidden="true">
+      <source type="image/webp" srcset="img/fachada-pdc-960.webp 960w, img/fachada-pdc.webp 1600w" sizes="(max-width: 860px) 100vw, 68vw">
+      <img src="img/fachada-pdc.jpg" srcset="img/fachada-pdc-960.jpg 960w, img/fachada-pdc.jpg 1600w" sizes="(max-width: 860px) 100vw, 68vw" alt="" width="1600" height="1200" fetchpriority="high">
+    </picture>
+    <div class="conteiner destaque__conteudo">
+      <p class="status-aberto" id="statusAberto" hidden><span class="status-aberto__bolinha"></span><span id="statusAbertoTexto"></span></p>
+      <span class="sobretitulo">Excelência automotiva para quem exige mais.</span>
+      <h1>Seu carro merece <span class="texto-dourado">cuidado e dedicação de verdade.</span></h1>
+      <div class="linha-vermelha"></div>
+      <p>Do diagnóstico à manutenção, cuidamos do seu veículo com transparência e profissionais especializados. Agende seu atendimento e descubra um novo padrão de cuidado automotivo.</p>
+      <div class="destaque__acoes">
+        <a href="https://wa.me/5585989083665?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20servi%C3%A7o.%0ACarro%20(modelo%20e%20ano)%3A%20%0AServi%C3%A7o%3A%20%0AMelhor%20dia%20e%20hor%C3%A1rio%3A%20" class="botao botao--dourado botao--brilho" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" class="icone"><use href="#icone-whats"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+        <a href="#servicos" class="botao botao--contorno">Ver serviços</a>
+      </div>
+    </div>
+    </div>
+
+    <!-- SLIDE 2: carro interativo -->
+    <div class="destaque__slide" aria-roledescription="slide" aria-label="2 de 3" inert>
+      <div class="conteiner carro-slide">
+        <div class="carro-slide__texto">
+          <span class="sobretitulo">Excelência automotiva para quem exige mais.</span>
+          <h2 class="destaque__titulo">Onde seu carro <span class="texto-dourado">precisa de atenção?</span></h2>
+          <div class="linha-vermelha"></div>
+          <p>Toque na parte do carro e veja como a PDC Garage pode resolver. Diagnóstico com transparência e orçamento antes de qualquer serviço.</p>
+          <div class="destaque__acoes">
+            <a href="https://wa.me/5585989083665?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20servi%C3%A7o.%0ACarro%20(modelo%20e%20ano)%3A%20%0AServi%C3%A7o%3A%20%0AMelhor%20dia%20e%20hor%C3%A1rio%3A%20" class="botao botao--dourado botao--brilho" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" class="icone"><use href="#icone-whats"/></svg>
+              Agendar pelo WhatsApp
+            </a>
+            <a href="#servicos" class="botao botao--contorno">Ver serviços</a>
+          </div>
+        </div>
+
+        <!-- Carro: os pontos são posicionados em % sobre o desenho (viewBox 600 x 240) -->
+        <div class="carro" id="carro">
+          <div class="carro__area-cartao">
+            <div class="carro__cartao" id="carroCartao" role="region" aria-live="polite" aria-label="Serviço selecionado" hidden>
+              <h3 id="carroCartaoTitulo"></h3>
+              <p id="carroCartaoTexto"></p>
+              <a id="carroCartaoBotao" class="botao botao--dourado botao--pequeno" href="#" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" class="icone"><use href="#icone-whats"/></svg>
+                <span id="carroCartaoBotaoTexto">Agendar</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="carro__palco">
+            <svg class="carro__desenho" viewBox="0 0 600 240" aria-hidden="true">
+              <!-- linhas técnicas de apoio -->
+              <g class="carro__guia">
+                <path d="M10 214H590"/>
+                <path d="M140 222v12M460 222v12M140 228H460"/>
+                <path d="M140 120v100M460 120v100"/>
+              </g>
+              <!-- carroceria -->
+              <path d="M50 180H40Q34 160 38 142L44 124Q50 116 64 114L150 108L210 70Q222 62 240 61L330 60Q350 60 362 70L410 108L515 118Q548 124 560 138L566 160Q566 176 556 180H500A40 40 0 0 0 420 180H180A40 40 0 0 0 100 180Z"/>
+              <!-- vidros -->
+              <path d="M168 106L214 76Q222 70 234 70H282V106Z"/>
+              <path d="M292 70H328Q344 70 354 79L384 106H292Z"/>
+              <!-- portas, frisos e detalhes -->
+              <path class="carro__fino" d="M46 140H562"/>
+              <path class="carro__fino" d="M287 70V176M190 108L188 168M398 110L400 168"/>
+              <path d="M236 124h18M346 124h18"/>
+              <path d="M394 100l12-4v10z"/>
+              <!-- volante e painel (visto pela janela da frente) -->
+              <circle class="carro__fino" cx="338" cy="92" r="9"/>
+              <path class="carro__fino" d="M347 98L380 103"/>
+              <path d="M538 128l18 8-10 4z"/>
+              <path d="M40 130h10v14h-8"/>
+              <!-- rodas -->
+              <g>
+                <circle cx="140" cy="180" r="33"/>
+                <circle cx="140" cy="180" r="21"/>
+                <circle cx="140" cy="180" r="5"/>
+                <path class="carro__fino" d="M140 159v16M140 185v16M119 180h16M145 180h16"/>
+              </g>
+              <g>
+                <circle cx="460" cy="180" r="33"/>
+                <circle cx="460" cy="180" r="21"/>
+                <circle class="carro__fino" cx="460" cy="180" r="15" stroke-dasharray="3 3"/>
+                <circle cx="460" cy="180" r="5"/>
+                <path d="M447 163a18 18 0 0 1 14-4"/>
+              </g>
+            </svg>
+
+            <!-- Pontos clicáveis: left/top em % do desenho -->
+            <button class="carro__ponto" type="button" style="left:76.7%;top:75%" aria-label="Ver serviço de freios" aria-controls="carroCartao" aria-expanded="false"
+              data-titulo="Freios" data-texto="Pastilhas, discos e fluido. Revisão completa do sistema." data-servico="freios"></button>
+            <button class="carro__ponto" type="button" style="left:23.3%;top:75%" aria-label="Ver serviço de suspensão" aria-controls="carroCartao" aria-expanded="false"
+              data-titulo="Suspensão" data-texto="Amortecedores, molas, buchas e alinhamento." data-servico="suspensão"></button>
+            <button class="carro__ponto" type="button" style="left:78.3%;top:46.7%" aria-label="Ver serviço de motor e revisão" aria-controls="carroCartao" aria-expanded="false"
+              data-titulo="Motor e revisão" data-texto="Revisão geral e diagnóstico do motor." data-servico="motor e revisão"></button>
+            <button class="carro__ponto" type="button" style="left:60%;top:79%" aria-label="Ver serviço de troca de óleo" aria-controls="carroCartao" aria-expanded="false"
+              data-titulo="Troca de óleo" data-texto="Óleo e filtros no prazo certo." data-servico="troca de óleo"></button>
+            <button class="carro__ponto" type="button" style="left:92.7%;top:62.5%" aria-label="Ver serviço de injeção eletrônica" aria-controls="carroCartao" aria-expanded="false"
+              data-titulo="Injeção eletrônica" data-texto="Diagnóstico computadorizado e limpeza de bicos." data-servico="injeção eletrônica"></button>
+            <button class="carro__ponto" type="button" style="left:41.7%;top:36.7%" aria-label="Ver serviço de ar-condicionado" aria-controls="carroCartao" aria-expanded="false"
+              data-titulo="Ar-condicionado" data-texto="Carga de gás, limpeza e higienização." data-servico="ar-condicionado"></button>
+            <button class="carro__ponto" type="button" style="left:56.3%;top:38.3%" aria-label="Ver serviço de luzes no painel" aria-controls="carroCartao" aria-expanded="false"
+              data-titulo="Luzes no painel" data-texto="Acendeu alguma luz de alerta? Fazemos o diagnóstico e a revisão elétrica do seu carro." data-servico="revisão elétrica"
+              data-mensagem="Olá! Quero agendar uma revisão elétrica no meu carro."></button>
+          </div>
+
+          <p class="carro__dica">Toque nas partes do carro para ver os serviços</p>
+
+          <!-- linha pontilhada entre o ponto e o cartão (desenhada pelo app.js) -->
+          <svg class="carro__linha" aria-hidden="true"><line id="carroLinha"/></svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 3: calculadora da próxima troca de óleo -->
+    <div class="destaque__slide" aria-roledescription="slide" aria-label="3 de 3" inert>
+      <div class="conteiner carro-slide">
+        <div class="carro-slide__texto">
+          <span class="sobretitulo">Excelência automotiva para quem exige mais.</span>
+          <h2 class="destaque__titulo">Seu carro tem <span class="texto-dourado">hora certa de revisar.</span></h2>
+          <div class="linha-vermelha"></div>
+          <p>Informe a quilometragem e descubra quando fazer a próxima troca de óleo. A gente lembra você e cuida do resto.</p>
+          <div class="destaque__acoes">
+            <a href="#" class="botao botao--dourado botao--brilho js-whatsapp">
+              <svg viewBox="0 0 24 24" class="icone"><use href="#icone-whats"/></svg>
+              Agendar pelo WhatsApp
+            </a>
+            <a href="#servicos" class="botao botao--contorno">Ver serviços</a>
+          </div>
+        </div>
+
+        <form class="revisao" id="revisao" novalidate>
+          <h3 class="revisao__titulo">Quando é sua próxima revisão?</h3>
+          <p class="revisao__sub">Descubra em segundos e já deixe agendado.</p>
+
+          <label class="revisao__campo">
+            <span>Quilometragem atual</span>
+            <input type="text" inputmode="numeric" id="revisaoKmAtual" placeholder="Ex.: 48.500" autocomplete="off">
+          </label>
+
+          <fieldset class="revisao__campo">
+            <legend>Última troca de óleo</legend>
+            <div class="revisao__dupla">
+              <input type="date" id="revisaoData" aria-label="Data da última troca de óleo">
+              <input type="text" inputmode="numeric" id="revisaoKmTroca" placeholder="Km na troca" aria-label="Quilometragem na última troca de óleo" autocomplete="off">
+            </div>
+          </fieldset>
+
+          <div class="revisao__resultado" id="revisaoResultado" aria-live="polite">
+            <span class="revisao__rotulo">Sua próxima troca de óleo</span>
+            <strong class="revisao__valor" id="revisaoValor">Preencha os campos acima</strong>
+            <span class="revisao__detalhe" id="revisaoDetalhe">Calculamos pelo que vencer primeiro: quilometragem ou tempo.</span>
+            <div class="revisao__barra" aria-hidden="true"><span id="revisaoResto"></span></div>
+          </div>
+
+          <a class="botao botao--dourado revisao__botao" id="revisaoBotao" href="#" target="_blank" rel="noopener">Agendar minha revisão</a>
+          <p class="revisao__nota" id="revisaoNota"></p>
+        </form>
+      </div>
+    </div>
+
+    </div>
+
+    <!-- Navegação entre os slides -->
+    <button class="destaque__seta destaque__seta--esq" id="destaqueAnterior" type="button" aria-label="Slide anterior"><svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button>
+    <button class="destaque__seta destaque__seta--dir" id="destaqueProximo" type="button" aria-label="Próximo slide"><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+    <div class="destaque__pontos" id="destaquePontos">
+      <button type="button" class="ativo" aria-label="Ir para o slide 1" aria-current="true"></button>
+      <button type="button" aria-label="Ir para o slide 2"></button>
+      <button type="button" aria-label="Ir para o slide 3"></button>
+    </div>
+  </section>
+
+  <!-- ===== SERVIÇOS ===== -->
+  <section class="secao" id="servicos">
+    <div class="conteiner">
+      <header class="secao__topo">
+        <span class="sobretitulo">O que fazemos?</span>
+        <h2>Nossos <span class="texto-dourado">serviços</span></h2>
+        <p>Tudo o que seu veículo precisa, em um só lugar.</p>
+      </header>
+
+      <div class="grade grade--4">
+        <article class="cartao">
+          <div class="cartao__icone"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+          <h3>Revisão e manutenção preventiva</h3>
+          <p>Prevenir sai mais barato que consertar: revisão periódica feita com atenção a cada detalhe.</p>
+        </article>
+        <article class="cartao">
+          <div class="cartao__icone"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4M6 13l3-4 3 3 3-5 3 6"/></svg></div>
+          <h3>Diagnóstico eletrônico</h3>
+          <p>Tecnologia para encontrar o problema de verdade, com explicação clara do que está acontecendo.</p>
+        </article>
+        <article class="cartao">
+          <div class="cartao__icone"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.2 4.2l2.8 2.8M17 17l2.8 2.8M1 12h4M19 12h4M4.2 19.8L7 17M17 7l2.8-2.8"/></svg></div>
+          <h3>Motor e câmbio automático</h3>
+          <p>Reparos de motor, manutenção e troca de fluido de câmbio automático.</p>
+        </article>
+        <article class="cartao">
+          <div class="cartao__icone"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+          <h3>Injeção eletrônica e módulos</h3>
+          <p>Limpeza de bicos, codificação e programação de módulos eletrônicos.</p>
+        </article>
+        <article class="cartao">
+          <div class="cartao__icone"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/></svg></div>
+          <h3>Alinhamento e balanceamento</h3>
+          <p>Alinhamento e balanceamento de precisão para mais estabilidade e economia de pneus.</p>
+        </article>
+        <article class="cartao">
+          <div class="cartao__icone"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 8V3M16 12h5"/></svg></div>
+          <h3>Suspensão, freios e pneus</h3>
+          <p>Amortecedores, pastilhas, discos e pneus com inspeção completa de segurança.</p>
+        </article>
+        <article class="cartao">
+          <div class="cartao__icone"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h3>Peças originais</h3>
+          <p>Trabalhamos com peças originais e de primeira linha, com procedência garantida.</p>
+        </article>
+        <article class="cartao">
+          <div class="cartao__icone"><svg viewBox="0 0 24 24"><path d="M12 2.7C12 2.7 5 10 5 15a7 7 0 0 0 14 0c0-5-7-12.3-7-12.3z"/></svg></div>
+          <h3>Troca de óleo e lubrificação</h3>
+          <p>Troca rápida com óleo e filtros de qualidade, no tipo certo para o seu motor e no prazo recomendado.</p>
+        </article>
+      </div>
+
+      <div class="centro">
+        <a href="#" class="botao botao--dourado js-whatsapp">
+          <svg viewBox="0 0 24 24" class="icone"><use href="#icone-whats"/></svg>
+          Solicitar orçamento
+        </a>
+      </div>
+    </div>
+  </section>
+  <!--  DIFERENCIAIS  -->
+  <section class="secao secao--alternada" id="diferenciais">
+    <div class="conteiner">
+      <header class="secao__topo">
+        <span class="sobretitulo">Por que a PDC?</span>
+        <h2>Por que <span class="texto-dourado">confiar na PDC</span></h2>
+        <p>Transparência, preço justo e serviço bem feito: o que colocamos em cada atendimento para você voltar a confiar na oficina.</p>
+      </header>
+
+      <div class="grade grade--3">
+        <div class="diferencial">
+          <span class="diferencial__numero">01</span>
+          <h3>Transparência total</h3>
+          <p>Você sabe o que o carro tem e o que será feito: orçamento detalhado, fotos e aprovação antes de qualquer serviço.</p>
+        </div>
+        <div class="diferencial">
+          <span class="diferencial__numero">02</span>
+          <h3>Preço justo</h3>
+          <p>Orçamento claro, sem surpresa no valor e sem serviço empurrado. Você paga só pelo que o carro precisa.</p>
+        </div>
+        <div class="diferencial">
+          <span class="diferencial__numero">03</span>
+          <h3>Equipe especializada</h3>
+          <p>Equipe experiente e treinada para cuidar do seu carro com atenção a cada detalhe.</p>
+        </div>
+        <div class="diferencial">
+          <span class="diferencial__numero">04</span>
+          <h3>Equipamentos modernos</h3>
+          <p>Ferramentas certas para cada serviço, sem improviso e com mais segurança.</p>
+        </div>
+        <div class="diferencial">
+          <span class="diferencial__numero">05</span>
+          <h3>Qualidade garantida</h3>
+          <p>Peças de procedência e garantia em todos os serviços executados, para o carro sair resolvido.</p>
+        </div>
+        <div class="diferencial">
+          <span class="diferencial__numero">06</span>
+          <h3>Fácil de chegar</h3>
+          <p>Av. Ministro José Américo, 2189 – Cambeba, Fortaleza/CE. <a class="contato__rota" href="https://www.google.com/maps/dir/?api=1&destination=-3.8113496,-38.4814034" target="_blank" rel="noopener">Como chegar →</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--  SOBRE  -->
+  <section class="secao" id="sobre">
+    <div class="conteiner sobre">
+      <div class="sobre__midia">
+        <!-- Tour 3D: fotos e mapas de profundidade em img/tour, cenas configuradas em tour3d.js -->
+        <div class="tour" id="tour">
+          <canvas class="tour__tela" id="tourTela" aria-label="Tour 3D pelas instalações da PDC Garage" role="img"></canvas>
+          <div class="tour__sombra"></div>
+          <div class="tour__selo"><span></span>Tour 3D</div>
+          <button class="tour__giro" id="tourGiro" type="button">Ativar movimento</button>
+          <button class="tour__seta tour__seta--esq" id="tourAnterior" type="button" aria-label="Foto anterior"><svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button>
+          <button class="tour__seta tour__seta--dir" id="tourProxima" type="button" aria-label="Próxima foto"><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+          <div class="tour__info" id="tourInfo">
+            <div class="tour__passo" id="tourPasso"></div>
+            <h3 class="tour__titulo" id="tourTitulo"></h3>
+            <p class="tour__desc" id="tourDesc"></p>
+          </div>
+          <div class="tour__nav" id="tourNav"></div>
+          <img class="tour__reserva" src="img/tour/fachada.jpg" alt="Fachada da PDC Garage">
+        </div>
+      </div>
+      <div class="sobre__texto">
+        <span class="sobretitulo">Sobre nós</span>
+        <h2>O cuidado que seu carro merece, <span class="texto-dourado">a confiança que você procura</span></h2>
+        <div class="linha-vermelha"></div>
+        <p>A PDC Garage nasceu para oferecer um atendimento de confiança a quem precisa cuidar do carro sem dor de cabeça. Unimos conhecimento técnico, estrutura moderna e um atendimento próximo e honesto.</p>
+        <p>Do check-up preventivo ao reparo mais complexo, cuidamos de cada detalhe para que você rode com segurança, conforto e tranquilidade.</p>
+
+        <ul class="vantagens">
+          <li><svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8zM6 1v3M10 1v3M14 1v3"/></svg>Sala de espera com café e Wi-Fi</li>
+          <li><svg viewBox="0 0 24 24"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>Monitoramento por câmeras 24h</li>
+          <li><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/></svg>Garantia nos serviços</li>
+          <li><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>Check-up completo</li>
+          <li><svg viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>Leva e traz do seu veículo</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>Atendimento personalizado</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTAGRAM  -->
+  <section class="secao secao--alternada" id="instagram">
+    <div class="conteiner insta">
+      <div class="insta__texto">
+        <span class="sobretitulo">Siga a PDC</span>
+        <h2>Cada carro, <span class="texto-dourado">uma história</span></h2>
+        <div class="linha-vermelha"></div>
+        <p>No nosso Instagram você vê de perto a estrutura, a equipe e o cuidado com cada carro que passa pela oficina.</p>
+      </div>
+
+      <!-- Celular com o perfil da PDC (feito em HTML/CSS; a tela rola ao arrastar) -->
+      <div class="insta__celular">
+        <div class="celular">
+          <div class="celular__tela">
+            <div class="celular__rolagem" id="celularRolagem" tabindex="0" aria-label="Prévia do perfil @pdcgarageofc no Instagram">
+              <div class="ig">
+                <div class="ig__status"><span>9:41</span><span class="ig__status-icones" aria-hidden="true"><i></i><i></i><i></i></span></div>
+                <div class="ig__topo"><strong>pdcgarageofc</strong></div>
+
+                <div class="ig__perfil">
+                  <div class="ig__avatar"><img src="img/logo-escudo.png" alt="" loading="lazy"></div>
+                  <!-- Números do perfil em 01/12/2026: atualize de vez em quando -->
+                  <ul class="ig__numeros">
+                    <li><strong>14</strong>posts</li>
+                    <li><strong>785</strong>seguidores</li>
+                    <li><strong>573</strong>seguindo</li>
+                  </ul>
+                </div>
+
+                <div class="ig__bio">
+                  <strong>PDC GARAGE | Oficina em Fortaleza</strong>
+                  <span class="ig__categoria">Oficina automotiva</span>
+                  <span>Seu centro automotivo de confiança.</span>
+                  <span>📞 (85) 98908-3665</span>
+                  <span>📍 Av. Ministro José Américo, 2189 - Cambeba Fortaleza</span>
+                  <span class="ig__link">🔗 linktr.ee/CENTROAUTOMOTIVOPDC</span>
+                </div>
+
+                <div class="ig__botoes">
+                  <a href="#" class="js-instagram ig__seguir">Seguir</a>
+                  <a href="#" class="js-whatsapp">Mensagem</a>
+                </div>
+
+                <!-- Destaques do perfil (capas originais, baixadas do Instagram) -->
+                <div class="ig__destaques">
+                  <a href="#" class="js-instagram"><span class="ig__capa"><img src="img/destaque-avaliacao.jpg" alt="" loading="lazy"></span>Avaliação</a>
+                  <a href="#" class="js-instagram"><span class="ig__capa"><img src="img/destaque-servicos.jpg" alt="" loading="lazy"></span>Serviços</a>
+                  <a href="#" class="js-instagram"><span class="ig__capa"><img src="img/destaque-quem-somos.jpg" alt="" loading="lazy"></span>Quem Somos</a>
+                  <a href="#" class="js-instagram"><span class="ig__capa"><img src="img/destaque-funcionamento.jpg" alt="" loading="lazy"></span>Funcionamento</a>
+                </div>
+
+                <div class="ig__abas" aria-hidden="true"><span class="ativo">▦</span><span>▶</span></div>
+
+                <div class="ig__grade">
+                  <a href="#" class="js-instagram" aria-label="Ver post no Instagram"><img src="img/post1.jpg" alt="Post da PDC Garage no Instagram" loading="lazy"></a>
+                  <a href="https://www.instagram.com/reel/DdrMKixOt8p/" class="ig__video" target="_blank" rel="noopener" aria-label="Ver vídeo no Instagram"><img src="img/video1.png" alt="Vídeo da PDC Garage no Instagram" loading="lazy"></a>
+                  <a href="#" class="js-instagram" aria-label="Ver post no Instagram"><img src="img/post2.jpg" alt="Post da PDC Garage no Instagram" loading="lazy"></a>
+                  <a href="https://www.instagram.com/reel/DewmU7qh1wB/" class="ig__video" target="_blank" rel="noopener" aria-label="Ver vídeo no Instagram"><img src="img/video2.png" alt="Vídeo da PDC Garage no Instagram" loading="lazy"></a>
+                  <a href="#" class="js-instagram" aria-label="Ver post no Instagram"><img src="img/post3.jpg" alt="Post da PDC Garage no Instagram" loading="lazy"></a>
+                  <a href="#" class="js-instagram ig__mais"><svg viewBox="0 0 24 24"><use href="#icone-instagram"/></svg>Ver tudo</a>
+                </div>
+              </div>
+            </div>
+            <span class="celular__ilha" aria-hidden="true"></span>
+            <span class="celular__reflexo" aria-hidden="true"></span>
+            <span class="celular__home" aria-hidden="true"></span>
+            <span class="celular__dica" id="celularDica" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2v20M8 18l4 4 4-4M8 6l4-4 4 4"/></svg>Arraste para explorar
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="insta__extra">
+        <ul class="insta__lista">
+          <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>Bastidores da oficina e serviços reais</li>
+          <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>Dicas de manutenção em linguagem simples</li>
+          <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>Os carros que passam por aqui</li>
+        </ul>
+        <div class="insta__acoes">
+          <a href="#" class="botao botao--dourado js-instagram">
+            <svg viewBox="0 0 24 24" class="icone"><use href="#icone-instagram"/></svg>
+            Seguir no Instagram
+          </a>
+          <a href="#" class="botao botao--contorno js-whatsapp">
+            <svg viewBox="0 0 24 24" class="icone"><use href="#icone-whats"/></svg>
+            Falar no WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CHAMADA PARA AÇÃO ===== -->
+  <section class="chamada">
+    <div class="conteiner chamada__interno">
+      <div>
+        <h2>Agende agora a revisão do seu veículo</h2>
+        <p>Fale com a nossa equipe e receba um atendimento rápido pelo WhatsApp.</p>
+      </div>
+      <a href="#" class="botao botao--escuro js-whatsapp">
+        <svg viewBox="0 0 24 24" class="icone"><use href="#icone-whats"/></svg>
+        Falar no WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== CONTATO ===== -->
+  <section class="secao secao--alternada" id="contato">
+    <div class="conteiner contato">
+      <div class="contato__info">
+        <span class="sobretitulo">Onde estamos</span>
+        <h2>Venha nos <span class="texto-dourado">visitar</span></h2>
+        <!-- Troque os dados abaixo pelos dados reais da oficina -->
+        <ul class="contato__lista">
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div><strong>Endereço</strong><span>Av. Ministro José Américo, 2189 – Cambeba, Fortaleza/CE</span><a class="contato__rota" href="https://www.google.com/maps/place/PDC+GARAGE/@-3.8113496,-38.4814034,17z/data=!3m1!4b1!4m6!3m5!1s0x7c745fd8422b731:0x3a14287773adf939!8m2!3d-3.8113496!4d-38.4814034!16s%2Fg%2F11ssfdk4r6" target="_blank" rel="noopener">Como chegar →</a></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+            <div><strong>Telefone / WhatsApp</strong><span>(85) 98908-3665</span><a class="contato__rota" href="https://wa.me/5585989083665" target="_blank" rel="noopener">Agendamento →</a></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <div><strong>Horário</strong><span>Segunda a sexta: 07:30h às 17:30h<br>Sábado: 07:30h às 12h</span></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+            <div><strong>E-mail</strong><span>centroautomotivopdcgarage@gmail.com</span></div>
+          </li>
+        </ul>
+      </div>
+      <div class="contato__mapa">
+        <!-- Localização da PDC Garage no Google Maps -->
+        <iframe title="Mapa PDC Garage" src="https://maps.google.com/maps?q=-3.8113496,-38.4814034&z=17&hl=pt-BR&output=embed" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <!-- Camada clicável por cima do mapa: abre a rota até a oficina -->
+        <a class="contato__mapa-link" href="https://www.google.com/maps/dir/?api=1&destination=-3.8113496,-38.4814034" target="_blank" rel="noopener" aria-label="Abrir rota até a PDC Garage no Google Maps">
+          <span>
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Clique para traçar a rota
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RODAPÉ ===== -->
+  <footer class="rodape">
+    <div class="conteiner rodape__interno">
+      <a href="#inicio" class="rodape__marca" aria-label="PDC Garage - voltar ao início">
+        <img src="img/logo-texto.png" alt="Centro Automotivo PDC Garage">
+      </a>
+      <nav class="rodape__menu">
+        <a href="#servicos">Serviços</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato / Localização</a>
+      </nav>
+      <p class="rodape__copyright">© <span id="ano"></span> PDC Garage. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante do WhatsApp -->
+  <a href="#" class="whats-flutuante js-whatsapp" aria-label="Falar pelo WhatsApp">
+    <svg viewBox="0 0 24 24"><use href="#icone-whats"/></svg>
+  </a>
+
+  <!-- Ícones reutilizáveis -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="icone-instagram" viewBox="0 0 24 24">
+      <rect x="2" y="2" width="20" height="20" rx="5"/>
+      <circle cx="12" cy="12" r="4.5"/>
+      <circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/>
+    </symbol>
+    <symbol id="icone-whats" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.300.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.300.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.900 0 5.4-4.4 9.8-9.8 9.8zM20.5 3.5C18.2 1.2 15.2 0 12 0 5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.4z"/>
+    </symbol>
+  </svg>
+
+  <script src="app.js?v=2026-12-02"></script>
+  <script src="tour3d.js?v=2026-12-02"></script>
+</body>
+</html>
