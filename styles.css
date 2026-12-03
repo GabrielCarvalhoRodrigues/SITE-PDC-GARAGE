@@ -309,7 +309,7 @@ svg { stroke: currentColor; stroke-width: 1.8; fill: none; stroke-linecap: round
 /* ---------- Slides da abertura ---------- */
 /* Os slides ficam empilhados na mesma célula da grade: a altura é a do maior.
    (sem position, para a foto do slide 1 continuar ocupando a seção inteira) */
-.destaque__slides { display: grid; width: 100%; }
+.destaque__slides { display: grid; grid-template-columns: minmax(0, 1fr); width: 100%; }
 .destaque__slide {
   grid-area: 1 / 1;
   align-self: center;
@@ -1104,7 +1104,7 @@ svg { stroke: currentColor; stroke-width: 1.8; fill: none; stroke-linecap: round
   .menu a:not(.botao) { font-size: 1.05rem; }
   .botao-menu { position: relative; z-index: 2; }
 
-  /* Celular: a foto ocupa a seção inteira, com degradê mais escuro */
+  /* Celular: a foto da fachada ocupa a seção inteira, como fundo */
   .destaque { min-height: 100svh; }
   .destaque__foto { left: 0; }
 
@@ -1123,10 +1123,14 @@ svg { stroke: currentColor; stroke-width: 1.8; fill: none; stroke-linecap: round
   .insta__acoes { justify-content: center; }
   /* no celular: o maior possível sem passar da tela, mantendo a proporção */
   .celular { --pw: min(350px, calc(100vw - 2.5rem)); --ph: calc(var(--pw) * 2.05); --pr: 52px; }
+  /* Texto da abertura mais embaixo, com menos espaço sobrando em cima e embaixo */
+  .destaque { align-items: flex-end; padding: 6.5rem 0 5.5rem; }
+  /* No celular cada slide tem a própria altura: os escondidos não esticam a abertura */
+  .destaque__slide:not(.ativo) { position: absolute; inset-inline: 0; top: 0; }
+  /* Degradê por cima da foto: mais claro em cima (aparece a fachada), mais escuro atrás do texto */
   .destaque__foto::after {
     background:
-      linear-gradient(to top, rgba(7, 11, 20, 0.95) 0%, rgba(7, 11, 20, 0) 40%),
-      rgba(7, 11, 20, 0.85);
+      linear-gradient(to top, rgba(7, 11, 20, 1) 0%, rgba(7, 11, 20, 0.88) 50%, rgba(7, 11, 20, 0.45) 80%, rgba(7, 11, 20, 0.6) 100%);
   }
 }
 
