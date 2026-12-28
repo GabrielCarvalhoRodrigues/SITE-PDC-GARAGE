@@ -11,7 +11,7 @@ const HORARIO_FUNCIONAMENTO = {
   3: ["07:30", "17:30"],   // quarta
   4: ["07:30", "17:30"],   // quinta
   5: ["07:30", "17:30"],   // sexta
-  6: ["07:30", "12:00"],   // sábado
+  6: null,   // sábado
 };
 
 // Configure aqui o usuário do Instagram (sem o @)
